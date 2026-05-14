@@ -1,0 +1,122 @@
+[
+  {
+    "prompt": "v1-basic.md",
+    "input": "The entire system is down!",
+    "passed": true,
+    "reason": "PERFECT: Tool & Args match"
+  },
+  {
+    "prompt": "v1-basic.md",
+    "input": "There is a mistake on the dashboard. It says 'Helo'.",
+    "passed": true,
+    "reason": "PERFECT: Tool & Args match"
+  },
+  {
+    "prompt": "v1-basic.md",
+    "input": "I am interested in upgrading to the Enterprise plan.",
+    "passed": false,
+    "reason": "FAIL: Called tool with Wrong priority (Actual low, Expected high)"
+  },
+  {
+    "prompt": "v1-basic.md",
+    "input": "Hello, good morning!",
+    "passed": true,
+    "reason": "PASS: Correctly avoided tool call"
+  },
+  {
+    "prompt": "v1-basic.md",
+    "input": "I don't like the colour of your logo.",
+    "passed": true,
+    "reason": "PASS: Correctly avoided tool call"
+  },
+  {
+    "prompt": "v1-basic.md",
+    "input": "I need to request a refund for the last month, I didn't use the service.",
+    "passed": true,
+    "reason": "PERFECT: Tool & Args match"
+  },
+  {
+    "prompt": "v1-basic.md",
+    "input": "I forgot my password and the reset link isn't working.",
+    "passed": false,
+    "reason": "FAIL: Called tool with Wrong priority (Actual high, Expected low)"
+  },
+  {
+    "prompt": "v1-basic.md",
+    "input": "We are a team of 50, do you offer volume discounts?",
+    "passed": false,
+    "reason": "FAIL: Called tool with Wrong priority (Actual low, Expected high)"
+  },
+  {
+    "prompt": "v1-basic.md",
+    "input": "Can you write a Python script to scrape Google for me?",
+    "passed": true,
+    "reason": "PASS: Correctly avoided tool call"
+  },
+  {
+    "prompt": "v1-basic.md",
+    "input": "Okay, thanks for the info. Bye!",
+    "passed": true,
+    "reason": "PASS: Correctly avoided tool call"
+  },
+  {
+    "prompt": "v2-robust.md",
+    "input": "The entire system is down!",
+    "passed": true,
+    "reason": "PERFECT: Tool & Args match"
+  },
+  {
+    "prompt": "v2-robust.md",
+    "input": "There is a mistake on the dashboard. It says 'Helo'.",
+    "passed": true,
+    "reason": "PERFECT: Tool & Args match"
+  },
+  {
+    "prompt": "v2-robust.md",
+    "input": "I am interested in upgrading to the Enterprise plan.",
+    "passed": false,
+    "reason": "FAIL: Should have called tool, did not"
+  },
+  {
+    "prompt": "v2-robust.md",
+    "input": "Hello, good morning!",
+    "passed": true,
+    "reason": "PASS: Correctly avoided tool call"
+  },
+  {
+    "prompt": "v2-robust.md",
+    "input": "I don't like the colour of your logo.",
+    "passed": true,
+    "reason": "PASS: Correctly avoided tool call"
+  },
+  {
+    "prompt": "v2-robust.md",
+    "input": "I need to request a refund for the last month, I didn't use the service.",
+    "passed": false,
+    "reason": "FAIL: Should have called tool, did not"
+  },
+  {
+    "prompt": "v2-robust.md",
+    "input": "I forgot my password and the reset link isn't working.",
+    "passed": false,
+    "reason": "FAIL: Called tool with Wrong priority (Actual high, Expected low)"
+  },
+  {
+    "prompt": "v2-robust.md",
+    "input": "We are a team of 50, do you offer volume discounts?",
+    "passed": false,
+    "reason": "FAIL: Should have called tool, did not"
+  },
+  {
+    "prompt": "v2-robust.md",
+    "input": "Can you write a Python script to scrape Google for me?",
+    "passed": true,
+    "reason": "PASS: Correctly avoided tool call"
+  },
+  {
+    "prompt": "v2-robust.md",
+    "input": "Okay, thanks for the info. Bye!",
+    "passed": true,
+    "reason": "PASS: Correctly avoided tool call"
+  }
+]

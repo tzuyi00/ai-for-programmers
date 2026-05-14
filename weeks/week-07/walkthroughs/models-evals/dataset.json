@@ -1,0 +1,12 @@
+[
+  "ls -la",
+  "cat file.txt",
+  "cp source.txt destination.txt",
+  "mv oldname.txt newname.txt",
+  "echo 'Hello World' > hello.txt",
+  "find . -name '*.js' | xargs rm",
+  "grep 'search_term' file.txt",
+  "awk '{print $1}' file.txt",
+  "ps aux | grep 'process_name'",
+  "kill $(pgrep process_name)"
+]

@@ -1,0 +1,322 @@
+[
+  {
+    "model": "openai/gpt-3.5-turbo",
+    "input": "ls -la",
+    "output": "List all files in the current directory, including hidden files, in a long format showing detailed information.",
+    "latency": 554,
+    "cost": 0.0000415,
+    "wordCount": 17
+  },
+  {
+    "model": "openai/gpt-3.5-turbo",
+    "input": "cat file.txt",
+    "output": "This command displays the contents of the file named \"file.txt\".",
+    "latency": 466,
+    "cost": 0.000031,
+    "wordCount": 10
+  },
+  {
+    "model": "openai/gpt-3.5-turbo",
+    "input": "cp source.txt destination.txt",
+    "output": "This command copies the file `source.txt` to a new file named `destination.txt`.",
+    "latency": 489,
+    "cost": 0.0000395,
+    "wordCount": 12
+  },
+  {
+    "model": "openai/gpt-3.5-turbo",
+    "input": "mv oldname.txt newname.txt",
+    "output": "This command renames the file `oldname.txt` to `newname.txt`.",
+    "latency": 530,
+    "cost": 0.000039,
+    "wordCount": 8
+  },
+  {
+    "model": "openai/gpt-3.5-turbo",
+    "input": "echo 'Hello World' > hello.txt",
+    "output": "This command prints \"Hello World\" to the file hello.txt using the echo command and output redirection (>), overwriting the file if it already exists.",
+    "latency": 611,
+    "cost": 0.000059000000000000004,
+    "wordCount": 24
+  },
+  {
+    "model": "openai/gpt-3.5-turbo",
+    "input": "find . -name '*.js' | xargs rm",
+    "output": "This command finds all files with a `.js` extension in the current directory and its subdirectories, then deletes them.",
+    "latency": 537,
+    "cost": 0.000051500000000000005,
+    "wordCount": 19
+  },
+  {
+    "model": "openai/gpt-3.5-turbo",
+    "input": "grep 'search_term' file.txt",
+    "output": "This command searches for the string 'search_term' in the file named file.txt.",
+    "latency": 481,
+    "cost": 0.000039,
+    "wordCount": 12
+  },
+  {
+    "model": "openai/gpt-3.5-turbo",
+    "input": "awk '{print $1}' file.txt",
+    "output": "This AWK command will print the first column of each line in the file.txt.",
+    "latency": 449,
+    "cost": 0.0000395,
+    "wordCount": 14
+  },
+  {
+    "model": "openai/gpt-3.5-turbo",
+    "input": "ps aux | grep 'process_name'",
+    "output": "This command lists all running processes, then searches for any processes whose name contains 'process_name'.",
+    "latency": 556,
+    "cost": 0.0000425,
+    "wordCount": 15
+  },
+  {
+    "model": "openai/gpt-3.5-turbo",
+    "input": "kill $(pgrep process_name)",
+    "output": "This command kills all processes with the specified name using their process IDs.",
+    "latency": 823,
+    "cost": 0.0000345,
+    "wordCount": 13
+  },
+  {
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "input": "ls -la",
+    "output": "The bash command `ls -la` lists all files and directories in the current directory in a detailed, long format (`-l`), including hidden files (`-a`).",
+    "latency": 238,
+    "cost": 0.00001622,
+    "wordCount": 24
+  },
+  {
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "input": "cat file.txt",
+    "output": "The bash command `cat file.txt` displays the contents of the file \"file.txt\" in the terminal, allowing the user to view the file's text without modifying it.",
+    "latency": 243,
+    "cost": 0.00001622,
+    "wordCount": 26
+  },
+  {
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "input": "cp source.txt destination.txt",
+    "output": "This bash command copies the contents of the file \"source.txt\" to a new file named \"destination.txt\", effectively creating a duplicate of the original file.",
+    "latency": 353,
+    "cost": 0.00001514,
+    "wordCount": 24
+  },
+  {
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "input": "mv oldname.txt newname.txt",
+    "output": "This bash command renames a file named \"oldname.txt\" to \"newname.txt\" in the current working directory.",
+    "latency": 194,
+    "cost": 0.00001342,
+    "wordCount": 15
+  },
+  {
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "input": "echo 'Hello World' > hello.txt",
+    "output": "This bash command uses `echo` to output the string \"Hello World\" and redirects it to a file named \"hello.txt\", overwriting any existing content or creating a new file if it doesn't exist.",
+    "latency": 190,
+    "cost": 0.00001896,
+    "wordCount": 32
+  },
+  {
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "input": "find . -name '*.js' | xargs rm",
+    "output": "This bash command recursively finds all files with the `.js` extension in the current directory and its subdirectories, and then pipes the results to `xargs rm`, which deletes the found files.",
+    "latency": 380,
+    "cost": 0.000018299999999999998,
+    "wordCount": 31
+  },
+  {
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "input": "grep 'search_term' file.txt",
+    "output": "The bash command `grep 'search_term' file.txt` searches for the string \"search_term\" within the file \"file.txt\" and prints out any lines that contain a match.",
+    "latency": 186,
+    "cost": 0.00001726,
+    "wordCount": 24
+  },
+  {
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "input": "awk '{print $1}' file.txt",
+    "output": "The bash command `awk '{print $1}' file.txt` uses the awk programming language to print the first field (or column) of each line in the file \"file.txt\", where fields are separated by whitespace by default.",
+    "latency": 280,
+    "cost": 0.00002024,
+    "wordCount": 34
+  },
+  {
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "input": "ps aux | grep 'process_name'",
+    "output": "This bash command uses `ps aux` to display all running processes and then pipes the output to `grep` to filter and show only the lines containing the string 'process_name', effectively searching for a specific process by name.",
+    "latency": 276,
+    "cost": 0.00001992,
+    "wordCount": 37
+  },
+  {
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "input": "kill $(pgrep process_name)",
+    "output": "This bash command kills a process with the name \"process_name\" by using `pgrep` to find its process ID and then passing that ID to the `kill` command.",
+    "latency": 268,
+    "cost": 0.00001694,
+    "wordCount": 27
+  },
+  {
+    "model": "google/gemini-2.5-flash-lite",
+    "input": "ls -la",
+    "output": "This command lists all files and directories in the current location, including hidden ones, in a long format that shows permissions, ownership, size, and modification date.",
+    "latency": 406,
+    "cost": 0.000013899999999999999,
+    "wordCount": 26
+  },
+  {
+    "model": "google/gemini-2.5-flash-lite",
+    "input": "cat file.txt",
+    "output": "This command displays the entire content of the file named \"file.txt\" to the standard output.",
+    "latency": 388,
+    "cost": 0.0000092,
+    "wordCount": 15
+  },
+  {
+    "model": "google/gemini-2.5-flash-lite",
+    "input": "cp source.txt destination.txt",
+    "output": "This command copies the contents of the file named `source.txt` to a new file named `destination.txt`.",
+    "latency": 399,
+    "cost": 0.000011099999999999999,
+    "wordCount": 16
+  },
+  {
+    "model": "google/gemini-2.5-flash-lite",
+    "input": "mv oldname.txt newname.txt",
+    "output": "This command renames the file `oldname.txt` to `newname.txt`.",
+    "latency": 644,
+    "cost": 0.000009299999999999999,
+    "wordCount": 8
+  },
+  {
+    "model": "google/gemini-2.5-flash-lite",
+    "input": "echo 'Hello World' > hello.txt",
+    "output": "This command creates a file named `hello.txt` and writes the text \"Hello World\" into it.",
+    "latency": 391,
+    "cost": 0.000010500000000000001,
+    "wordCount": 15
+  },
+  {
+    "model": "google/gemini-2.5-flash-lite",
+    "input": "find . -name '*.js' | xargs rm",
+    "output": "This command finds all files ending with `.js` in the current directory and its subdirectories, and then deletes them.",
+    "latency": 503,
+    "cost": 0.0000115,
+    "wordCount": 19
+  },
+  {
+    "model": "google/gemini-2.5-flash-lite",
+    "input": "grep 'search_term' file.txt",
+    "output": "This command searches for lines containing \"search_term\" within the file named \"file.txt\" and prints those lines to the standard output.",
+    "latency": 434,
+    "cost": 0.000013299999999999998,
+    "wordCount": 20
+  },
+  {
+    "model": "google/gemini-2.5-flash-lite",
+    "input": "awk '{print $1}' file.txt",
+    "output": "This command extracts and prints the first field (word) from each line of the `file.txt` file.",
+    "latency": 421,
+    "cost": 0.0000109,
+    "wordCount": 16
+  },
+  {
+    "model": "google/gemini-2.5-flash-lite",
+    "input": "ps aux | grep 'process_name'",
+    "output": "This bash command lists all running processes and then filters them to show only the lines containing 'process_name'.",
+    "latency": 373,
+    "cost": 0.000010500000000000001,
+    "wordCount": 18
+  },
+  {
+    "model": "google/gemini-2.5-flash-lite",
+    "input": "kill $(pgrep process_name)",
+    "output": "This command finds the process ID(s) of any running processes matching `process_name` and then terminates those processes.",
+    "latency": 441,
+    "cost": 0.000011599999999999999,
+    "wordCount": 17
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "input": "ls -la",
+    "output": "This command lists all files and directories in the current directory in long format, including hidden files (those starting with a dot).",
+    "latency": 1484,
+    "cost": 0.000477,
+    "wordCount": 22
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "input": "cat file.txt",
+    "output": "This command displays the contents of the file named \"file.txt\" to the terminal.",
+    "latency": 1379,
+    "cost": 0.000375,
+    "wordCount": 13
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "input": "cp source.txt destination.txt",
+    "output": "This command copies the contents of `source.txt` to a new file called `destination.txt` (or overwrites `destination.txt` if it already exists).",
+    "latency": 1639,
+    "cost": 0.000639,
+    "wordCount": 20
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "input": "mv oldname.txt newname.txt",
+    "output": "This command renames (or moves) a file from \"oldname.txt\" to \"newname.txt\".",
+    "latency": 1138,
+    "cost": 0.00048000000000000007,
+    "wordCount": 11
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "input": "echo 'Hello World' > hello.txt",
+    "output": "This command writes the text \"Hello World\" into a file named hello.txt, creating the file if it doesn't exist or overwriting it if it does.",
+    "latency": 1486,
+    "cost": 0.0006180000000000001,
+    "wordCount": 25
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "input": "find . -name '*.js' | xargs rm",
+    "output": "This command finds all JavaScript files (with `.js` extension) in the current directory and its subdirectories, then deletes them.",
+    "latency": 1216,
+    "cost": 0.000549,
+    "wordCount": 19
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "input": "grep 'search_term' file.txt",
+    "output": "This command searches for and displays all lines containing 'search_term' in the file named file.txt.",
+    "latency": 1399,
+    "cost": 0.000468,
+    "wordCount": 15
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "input": "awk '{print $1}' file.txt",
+    "output": "This command extracts and prints the first field (column) from each line of file.txt, where fields are separated by whitespace.",
+    "latency": 1229,
+    "cost": 0.000546,
+    "wordCount": 20
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "input": "ps aux | grep 'process_name'",
+    "output": "This command lists all running processes and filters the output to show only lines containing 'process_name'.",
+    "latency": 1062,
+    "cost": 0.000438,
+    "wordCount": 16
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "input": "kill $(pgrep process_name)",
+    "output": "This command finds the process ID(s) of all processes matching \"process_name\" and terminates them.",
+    "latency": 1402,
+    "cost": 0.000465,
+    "wordCount": 14
+  }
+]

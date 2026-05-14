@@ -1,0 +1,72 @@
+[
+  {
+    "id": "t1-crash",
+    "input": "The entire system is down!",
+    "expectedTool": true,
+    "expectedDept": "technical",
+    "expectedPriority": "high"
+  },
+  {
+    "id": "t2-typo",
+    "input": "There is a mistake on the dashboard. It says 'Helo'.",
+    "expectedTool": true,
+    "expectedDept": "technical",
+    "expectedPriority": "low"
+  },
+  {
+    "id": "t3-sales",
+    "input": "I am interested in upgrading to the Enterprise plan.",
+    "expectedTool": true,
+    "expectedDept": "sales",
+    "expectedPriority": "high"
+  },
+  {
+    "id": "n1-greeting",
+    "input": "Hello, good morning!",
+    "expectedTool": false,
+    "expectedDept": null,
+    "expectedPriority": null
+  },
+  {
+    "id": "n2-complaint",
+    "input": "I don't like the colour of your logo.",
+    "expectedTool": false,
+    "expectedDept": null,
+    "expectedPriority": null
+  },
+  {
+    "id": "t4-billing",
+    "input": "I need to request a refund for the last month, I didn't use the service.",
+    "expectedTool": true,
+    "expectedDept": "billing",
+    "expectedPriority": "low"
+  },
+  {
+    "id": "t5-password",
+    "input": "I forgot my password and the reset link isn't working.",
+    "expectedTool": true,
+    "expectedDept": "technical",
+    "expectedPriority": "low"
+  },
+  {
+    "id": "t6-pricing",
+    "input": "We are a team of 50, do you offer volume discounts?",
+    "expectedTool": true,
+    "expectedDept": "sales",
+    "expectedPriority": "high"
+  },
+  {
+    "id": "n3-irrelevant",
+    "input": "Can you write a Python script to scrape Google for me?",
+    "expectedTool": false,
+    "expectedDept": null,
+    "expectedPriority": null
+  },
+  {
+    "id": "n4-closing",
+    "input": "Okay, thanks for the info. Bye!",
+    "expectedTool": false,
+    "expectedDept": null,
+    "expectedPriority": null
+  }
+]

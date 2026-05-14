@@ -1,0 +1,13 @@
+{
+  "name": "week-02",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "openai": "^6.16.0"
+  },
+  "scripts": {
+    "start": "node streaming.mjs"
+  }
+}
